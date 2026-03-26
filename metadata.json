@@ -1,0 +1,7 @@
+{
+  "name": "Recipe Explorer",
+  "description": "Snap or upload a photo of your fridge and get personalized meal plans based on your ingredients using AI.\nMake it possible for access on android and ios phones too.\nAllow changing of modes (dark and light mode)\nAllow saving and sharing the recipe.\nimprove the camera UI\nAdd a sample picture of the generated recipe",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
